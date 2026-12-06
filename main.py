@@ -1,6 +1,6 @@
 """The 2027 Chaos Forecast Open -- deterministic one-line forecast.
 
-Writes the winning forecast (a single line, 138 characters) to
+Writes the winning forecast (a single line, 137 characters) to
 /output/entry.txt. No clock, no randomness: the winner is a constant
 string, so every run produces byte-identical output.
 
