@@ -10,7 +10,7 @@ in the bounty folder for all 16 candidates).
 
 import os
 
-WINNER = "The grocery receipt totals $214 for nine items, and Mom stares at it: 'That's a week of dinners for four.' She puts back the butter first."
+WINNER = "The bakery posts a sign: bread $11.20 a loaf, two per customer. A woman at the back mutters, 'I used to buy six.' The line does not move."
 
 
 def main() -> None:
